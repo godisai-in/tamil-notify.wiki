@@ -42,8 +42,8 @@ sequenceDiagram
     participant API
     participant Model
     Dev->>API: Save "Hi {user_name}, order {order_id} has shipped"
-    API->>Model: Hi <0>, order <1> has shipped
-    Model-->>API: Tamil text with <0> and <1>
+    API->>Model: Hi [0], order [1] has shipped
+    Model-->>API: Tamil text with [0] and [1]
     API->>API: Restore and validate
     API-->>Dev: Tamil template, status draft
     Dev->>API: Approve
